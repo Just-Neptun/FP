@@ -19,9 +19,9 @@
 -   Add a new dedicated event loader for this detector type: ATLASpix_Simple
 
 Histograms:
--   hitMap for all sensors    <----
+-   hitMap for all sensors
 
--   Divided canvas with the hitMap of all Timepix3 planes and the ATLASpix_Simple
+-   Divided canvas with the hitMap of all Timepix3 planes and the ATLASpix_Simple    <----
 
 Questions:
 -   Do you see any pattern? Can you explain it?
