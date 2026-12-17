@@ -50,7 +50,7 @@ This produces the nicest plots (after comparing max/min, mean, median).
 
 4.3 Clustering
 
--   Add Clustering4D to `03_clustering.conf`, use `time_cut_abs = 200ns`    <----
+-   Add Clustering4D to `03_clustering.conf`, use `time_cut_abs = 200ns`
 
 Histograms:
 -   clusterSize
@@ -58,7 +58,7 @@ Histograms:
 -   clusterSeedTot
 -   clusterWidthRow and clusterWidthColumn
 
--   Write macros to draw the following plots:
+-   Write macros to draw the following plots:    <----
     -   Overlay the clusterSize distribution for the ATLASpix_Simple and the Timepix3 (a plane of your choice). Tip: Use the draw option "same" to draw them on top of each other for a better
 comparison.
     -   Overlay the clusterWidthColumn and clusterWidthRow distributions for the ATLASpix_Simple.
