@@ -15,8 +15,9 @@ for i, h in enumerate(timepix3_hs):
     if not h:
         print(f"Missing: EventLoaderTimepix3/Timepix3_{i}/hitMap")
         continue
-    c = ROOT.TCanvas(f"c_{i}", "Histogram", 14080 * scale, 14080 * scale)
-    h.Draw()
+    c = ROOT.TCanvas(f"c_{i}", "Histogram", int(14080 * scale), int(14080 * scale))
+    c.SetCanvasSize(int(14080 * scale), int(14080 * scale))
+    h.Draw("COLZ")
     c.SetRealAspectRatio(1)
     c.SaveAs(save_path + f"timepix3_{i}_hitMap.pdf")
 
@@ -31,7 +32,8 @@ ysize = nrows * ypitch * scale
 print(f"Making {xsize} by {ysize} ATLASpix_Simple_hitMap")
 
 c = ROOT.TCanvas("c_ATLAS", "Histogram", int(xsize), int(ysize))
-atlas_h.Draw()
+c.SetCanvasSize(int(xsize), int(ysize))
+atlas_h.Draw("COLZ")
 c.SaveAs(save_path + "ATLASpix_Simple_hitMap.pdf")
 
 root_file.Close()
